@@ -14,9 +14,11 @@ I like systems I can still understand six months later: a real problem, a few mo
 
 | Project | The idea | Built with |
 | :--- | :--- | :--- |
+| [MineTeX](https://github.com/MGRAFF2006/minetex) | Write LaTeX in Minecraft chat, books and signs and see real formulas. A client mod, no server needed. | Java · Fabric · Forge |
+| [Mixyard](https://github.com/MGRAFF2006/mixyard) | Give your call, recording and headphones their own audio mix. Early development, Linux first. | Rust · PipeWire · Vue |
 | [Museum Rodenberg](https://github.com/MGRAFF2006/museum-rodenberg) | Bring local history online: exhibitions, artifacts, QR lookup, and seven languages. | React · TypeScript · Convex |
 | [Würfelblock / Kniffeldigi](https://github.com/MGRAFF2006/Kniffeldigi) | Roll real dice. Keep a shared Kniffel or Yatzy scorecard on your phones. | JavaScript · Cloudflare Workers · D1 |
-| [4=10 solver](https://github.com/MGRAFF2006/4is10-solver) · [Try it](https://4is10-solver.graff-mathis.workers.dev) | Drag four digits, choose your operators, and make ten. Exact arithmetic, entirely in the browser. | Vanilla JavaScript · Cloudflare |
+| [4=10 solver](https://github.com/MGRAFF2006/4is10-solver) · [Try it](https://4is10-solver.pages.dev) | Drag four digits, choose your operators, and make ten. Exact arithmetic, entirely in the browser. | Vanilla JavaScript · Cloudflare |
 | [Arch config](https://github.com/MGRAFF2006/config) | Dotfiles, package profiles, setup scripts, and a shared agent kit for my laptop and desktop. | Arch Linux · Hyprland / DWM · Neovim · Zsh |
 
 ### My corner of the stack
